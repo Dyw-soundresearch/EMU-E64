@@ -1,0 +1,44 @@
+[10ms] Platform: ZuluSCSI RP2040
+[10ms] FW Version: 23.07.01-release Jun 30 2023 16:12:07
+[11ms] DIP switch settings: debug log 0, termination 1
+[11ms] SCSI termination is enabled
+[12ms] Flash chip size: 4096 kB
+[14ms] SCSI target/disk mode selected by DIP switch, acting as a SCSI disk
+[52ms] SD card detected, FAT64 volume size: 60908 MB
+[53ms] SD MID: 0x03, OID: 0x53 0x44
+[53ms] SD Name: SC64G
+[53ms] SD Date: 6/2023
+[54ms] SD Serial: 0xFE5C29FD
+[55ms] Reading configuration from zuluscsi.ini
+[56ms] Active configuration:
+[57ms] -- SelectionDelay = 255
+[57ms] -- EnableUnitAttention = No
+[58ms] -- EnableSCSI2 = Yes
+[58ms] -- EnableSelLatch = No
+[58ms] -- MapLunsToIDs = No
+[59ms] -- EnableParity = Yes
+[121ms] Finding HDD images in directory SamplerZone:
+[123ms] -- Opening SamplerZone/HD00_512 Emu E4 Producer.img for id:0 lun:0
+[125ms] ---- Read prefetch enabled: 8192 bytes
+[125ms] -- Opening SamplerZone/HD10_512 Emu E4.img for id:1 lun:0
+[128ms] ---- Read prefetch enabled: 8192 bytes
+[128ms] -- Opening SamplerZone/HD20_512 Emu E4.img for id:2 lun:0
+[131ms] ---- Read prefetch enabled: 8192 bytes
+[131ms] -- Opening SamplerZone/HD30_512 Emu E4.img for id:3 lun:0
+[134ms] ---- Read prefetch enabled: 8192 bytes
+[135ms] -- Opening SamplerZone/HD40_512 Emu E4.img for id:4 lun:0
+[138ms] ---- Read prefetch enabled: 8192 bytes
+[138ms] -- Opening SamplerZone/HD50_512 Emu E4.img for id:5 lun:0
+[141ms] ---- Read prefetch enabled: 8192 bytes
+[142ms] -- Opening SamplerZone/HD60_512 Emu E4.img for id:6 lun:0
+[145ms] ---- Read prefetch enabled: 8192 bytes
+[150ms] -- Platform supports ROM drive up to 3740 kB
+[150ms] ---- ROM drive image not detected
+[150ms] SCSI ID:0 BlockSize:512 Type:0 Quirks:0 ImageSize:4184064kB
+[151ms] SCSI ID:1 BlockSize:512 Type:0 Quirks:0 ImageSize:4096000kB
+[152ms] SCSI ID:2 BlockSize:512 Type:0 Quirks:0 ImageSize:2097152kB
+[153ms] SCSI ID:3 BlockSize:512 Type:0 Quirks:0 ImageSize:4184064kB
+[153ms] SCSI ID:4 BlockSize:512 Type:0 Quirks:0 ImageSize:4184064kB
+[154ms] SCSI ID:5 BlockSize:512 Type:0 Quirks:0 ImageSize:4184064kB
+[155ms] SCSI ID:6 BlockSize:512 Type:0 Quirks:0 ImageSize:4184064kB
+[255ms] Initialization complete!
